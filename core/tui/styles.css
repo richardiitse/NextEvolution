@@ -1,0 +1,143 @@
+/* NextEvolution TUI Styles */
+
+/* Global styles */
+Screen {
+    background: $background;
+}
+
+/* Welcome screen */
+#welcome {
+    content-align: center middle;
+    height: 100%;
+    text-style: bold;
+    padding: 2;
+}
+
+/* Main Screen Layout */
+#chat_container {
+    width: 60%;
+    height: 1fr;
+    border-right: thick $primary;
+}
+
+#status_container {
+    width: 40%;
+    height: 1fr;
+    padding: 1;
+}
+
+#chat_title, #status_title {
+    text-align: center;
+    text-style: bold;
+    padding: 1;
+    background: $panel;
+}
+
+#input_container {
+    height: 3;
+    padding: 1;
+    dock: bottom;
+}
+
+#message_input {
+    width: 1fr;
+}
+
+#send_button {
+    width: 12;
+    margin-left: 1;
+}
+
+/* Chat Box */
+ChatBox {
+    height: 1fr;
+    padding: 1;
+    scroll: true;
+    border: solid $primary;
+}
+
+/* Status Bar */
+StatusBar {
+    height: 5;
+    border: solid $primary;
+    padding: 1;
+    margin-bottom: 1;
+}
+
+/* Evolution Panel */
+EvolutionPanel {
+    height: 1fr;
+    border: solid $primary;
+    padding: 1;
+}
+
+/* Status Screen */
+#status_title {
+    text-align: center;
+    text-style: bold;
+    padding: 1;
+}
+
+#status_content {
+    padding: 1;
+}
+
+.section_title {
+    text-style: bold;
+    padding-top: 1;
+    padding-bottom: 0;
+}
+
+#heartbeat_status, #evolution_status, #resource_status {
+    padding: 1;
+    background: $panel;
+    margin-bottom: 1;
+}
+
+#activity_table {
+    height: 1fr;
+}
+
+/* Evolution Screen */
+#evolution_title {
+    text-align: center;
+    text-style: bold;
+    padding: 1;
+}
+
+#evolution_content {
+    padding: 1;
+}
+
+#evolution_stats {
+    padding: 1;
+    background: $panel;
+    text-style: bold;
+    margin-bottom: 1;
+}
+
+#evolution_table {
+    height: 1fr;
+}
+
+/* Channels Screen */
+#channels_title {
+    text-align: center;
+    text-style: bold;
+    padding: 1;
+}
+
+#channels_content {
+    padding: 1;
+}
+
+.channel_title {
+    text-style: bold;
+    padding-top: 1;
+}
+
+.channel_desc {
+    padding-left: 2;
+    margin-bottom: 1;
+    text-style: dim;
+}
