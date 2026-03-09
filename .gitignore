@@ -25,6 +25,8 @@ env/
 # OMC State (optional - remove if you want to track state)
 .omc/state/
 .omc/sessions/
+.omc/sessions.json
+.omc/project-memory.json
 
 # OS
 .DS_Store
